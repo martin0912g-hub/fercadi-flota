@@ -16,8 +16,8 @@ void main() async {
 final _router = GoRouter(
   initialLocation: '/flota-login',
   routes: [
-    GoRoute(path: '/flota-login', builder: (_, _) => const FlotaLoginScreen()),
-    GoRoute(path: '/flota',       builder: (_, _) => const FlotaScreen()),
+    GoRoute(path: '/flota-login', builder: (context, state) => const FlotaLoginScreen()),
+    GoRoute(path: '/flota',       builder: (context, state) => const FlotaScreen()),
   ],
 );
 
